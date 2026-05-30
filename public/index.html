@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mini Social Media</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Mini Social Media</h1>
+      <div class="user-panel">
+        <div>
+          <label for="userSelect">Active user</label>
+          <select id="userSelect"></select>
+        </div>
+        <button id="showProfileBtn">My Profile</button>
+      </div>
+    </header>
+
+    <section class="card panel" id="setupPanel">
+      <h2>Start with a profile</h2>
+      <form id="profileForm">
+        <div class="field-row">
+          <label for="username">Username</label>
+          <input id="username" required placeholder="alice" />
+        </div>
+        <div class="field-row">
+          <label for="displayName">Display name</label>
+          <input id="displayName" required placeholder="Alice" />
+        </div>
+        <div class="field-row">
+          <label for="bio">Bio</label>
+          <textarea id="bio" rows="3" placeholder="Bio about you..."></textarea>
+        </div>
+        <button type="submit">Create profile</button>
+      </form>
+    </section>
+
+    <section class="card panel" id="postPanel">
+      <h2>Create a post</h2>
+      <form id="postForm">
+        <textarea id="postContent" placeholder="Share a thought..." required></textarea>
+        <button type="submit">Post</button>
+      </form>
+    </section>
+
+    <section class="card" id="feedPanel">
+      <h2>Feed</h2>
+      <div id="feed"></div>
+    </section>
+  </div>
+
+  <section class="card hidden" id="profilePanel">
+    <h2>Profile</h2>
+    <div id="profileView"></div>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
